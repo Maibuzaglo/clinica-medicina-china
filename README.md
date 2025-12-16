@@ -161,7 +161,7 @@ GET /treatments/by-patient/:id
 
 ### Gestión de Pacientes
 
-<img src="docs/Patients.png" width="700" />
+<img src="docs/Pacientes.png" width="700" />
 
 ### Ficha del Paciente
 
