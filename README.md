@@ -12,7 +12,7 @@ Este proyecto es una aplicación FullStack desarrollada como trabajo final del b
 
 ---
 
-## 👥 Miembro del equipo
+## Proyecto de:
 
 - **Mai** — Desarrollo completo del proyecto (frontend + backend + documentación)
 
@@ -175,49 +175,7 @@ GET /treatments/by-patient/:id
 
 ### Caso de uso — Clínica Medicina China
 
-```
-          ┌──────────┐
-          │  Admin    │
-          └─────┬────┘
-                │
-      ┌─────────┼───────────┐
-      ▼         ▼           ▼
-  Gestiona   Gestiona    Gestiona
- pacientes  tratamientos   pagos
-
-          ┌──────────┐
-          │ Usuario  │
-          └─────┬────┘
-                │
-     ┌──────────┼─────────┐
-     ▼          ▼         ▼
- se registra   inicia    compra
-               sesión   productos
-```
-
-### Diagrama de flujo — Login Admin
-
-```
-[Usuario ingresa email y password]
-               |
-               v
-      [POST /admin/login]
-               |
-      ¿Credenciales válidas?
-       /             \
-      sí             no
-      |              |
-      v              v
- [generar JWT]   [error 401]
-      |
-      v
-[guardar token en localStorage]
-      |
-      v
-    [Dashboard]
-```
-
----
+<img src="docs/diagramas.png" width="700" />
 
 ## Pruebas
 
