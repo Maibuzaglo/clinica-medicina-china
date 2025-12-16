@@ -153,7 +153,7 @@ GET /treatments/by-patient/:id
 
 ---
 
-## 📸 Capturas de pantalla
+## Capturas de pantalla
 
 ### Panel de Administración
 
@@ -169,7 +169,7 @@ GET /treatments/by-patient/:id
 
 ### Login
 
-<img src="docs/Login.png" width="700" />
+<img src="docs/Login.png" width="400" />
 
 ## Diagramas
 
